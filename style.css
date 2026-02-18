@@ -1,0 +1,24 @@
+body{
+    font-family: arial;
+    background-color: #2cb4d0;
+}
+
+.container{
+    width:350px;
+    margin: auto;
+    background: rgb(14, 86, 164);
+    padding: 20px;
+    box-shadow: 0 0 10px greenyellow;
+
+}
+.form-control{
+    margin-bottom: 15px;
+}
+.form-control input{
+    width: 100%;
+    padding:8px
+}
+.form-control small{
+    color: blue;
+    font-size: 12px;
+}
